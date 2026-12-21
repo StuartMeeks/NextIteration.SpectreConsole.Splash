@@ -44,4 +44,9 @@
 		<ProjectReference Include="..\..\src\NextIteration.SpectreConsole.Splash\NextIteration.SpectreConsole.Splash.csproj" />
 	</ItemGroup>
 
+	<!-- Security pin for a vulnerable transitive; see Directory.Packages.props. -->
+	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
+		<PackageReference Include="System.Text.Json" />
+	</ItemGroup>
+
 </Project>
